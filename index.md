@@ -92,10 +92,5 @@ On ESPN Gameday, Josh Allen takes a few steps and absolutely launches the second
 
 
 
-<h2>Other Throw Distances</h2>
-<a href="https://docs.google.com/spreadsheets/d/1y6TILxVNWvBeq3UfaSzv4GnLO7XkuWODCGdZ9Bes3r0/edit?usp=sharing" class="button big fit">See our spreadsheet</a>
-
-<hr />
-
 <h2>Know of a longer throw?</h2>
 <a href="mailto:info@thelongestthrow.com" class="button big fit">Send us an email</a>
